@@ -1,0 +1,12 @@
+# ops-toolkit 配置文件示例
+# 复制本文件为 config/ops.conf 后生效（ops.conf 已被 .gitignore 忽略，避免泄露 webhook）
+
+# 告警 webhook（钉钉 / 企业微信 / 自定义）。留空则仅本地提示，不发送。
+# 钉钉示例: https://oapi.dingtalk.com/robot/send?access_token=xxxx
+ALERT_WEBHOOK=""
+
+# 日志清理默认目标目录（空格分隔，可被 -D 覆盖）
+LOG_DIRS="/var/log /tmp"
+
+# 磁盘监控默认阈值（%）
+DISK_THRESHOLD=80
