@@ -1,0 +1,2 @@
+# 强制所有文本文件以 LF 换行，避免 Windows CRLF 破坏 Shell 脚本的 shebang 行
+* text=auto eol=lf
